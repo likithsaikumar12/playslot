@@ -1,0 +1,3 @@
+account_preferences|fk_account_preferences_user|user_id|users|id|CASCADE
+slots|fkbffemrnnie6i9mnonytu4wy4x|venue_id|venues|id|RESTRICT
+venues|fkq22to1hxop8unjpmeawieega6|owner_id|users|id|RESTRICT

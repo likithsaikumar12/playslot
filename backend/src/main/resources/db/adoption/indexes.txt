@@ -1,0 +1,15 @@
+account_preferences|primary|0|1|user_id
+bookings|primary|0|1|id
+payments|primary|0|1|id
+schedule_overrides|idx_override_venue_date|1|1|venue_id
+schedule_overrides|idx_override_venue_date|1|2|override_date
+schedule_overrides|primary|0|1|id
+slots|fkbffemrnnie6i9mnonytu4wy4x|1|1|venue_id
+slots|primary|0|1|id
+sports|primary|0|1|id
+sports|uktj61or3k005spbrx0lgjpwtde|0|1|name
+users|primary|0|1|id
+users|uk6dotkott2kjsp8vw4d0m25fb7|0|1|email
+venue_schedules|primary|0|1|id
+venues|fkq22to1hxop8unjpmeawieega6|1|1|owner_id
+venues|primary|0|1|id

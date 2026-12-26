@@ -1,0 +1,63 @@
+/* Scoped PlaySlot theme: existing Tailwind dashboard classes remain untouched. */
+:root {
+  --ps-ink: #172c26;
+  --ps-primary: #126b4b;
+  --ps-primary-dark: #0d5039;
+  --ps-muted: #5d6e65;
+  --ps-line: #dce6df;
+  --ps-surface: #f5f8f6;
+  --ps-white: #fff;
+  --ps-radius: 14px;
+  --ps-shadow: 0 12px 36px rgba(23, 44, 38, .12);
+}
+.ps-header, .ps-footer, .ps-account-page { color: var(--ps-ink); }
+.ps-header { position: sticky; top: 0; z-index: 40; background: var(--ps-white); border-bottom: 1px solid var(--ps-line); }
+.ps-navbar { max-width: 1280px; margin: 0 auto; padding: 13px 24px; display: flex; align-items: center; justify-content: space-between; gap: 24px; min-height: 68px; }
+.ps-brand { display: inline-flex; align-items: center; gap: 9px; color: var(--ps-ink); font-size: 22px; font-weight: 800; letter-spacing: -.7px; text-decoration: none; white-space: nowrap; }
+.ps-brand-icon { display: grid; place-items: center; width: 38px; height: 38px; background: var(--ps-primary); color: white; border-radius: 11px; }
+.ps-brand-accent { color: var(--ps-primary); }
+.ps-desktop-nav, .ps-nav-actions, .ps-desktop-auth { display: flex; align-items: center; gap: 8px; }
+.ps-nav-link { display: inline-flex; align-items: center; padding: 10px 12px; border-radius: 9px; color: var(--ps-muted); font-size: 14px; font-weight: 600; text-decoration: none; white-space: nowrap; }
+.ps-nav-link:hover, .ps-nav-link.is-active { background: #e7f2eb; color: var(--ps-primary-dark); }
+.ps-primary-button { display: inline-flex; justify-content: center; align-items: center; border-radius: 9px; padding: 10px 15px; background: var(--ps-primary); color: white; text-decoration: none; font-size: 14px; font-weight: 650; }
+.ps-primary-button:hover { background: var(--ps-primary-dark); }
+.ps-profile-menu { position: relative; }
+.ps-profile-trigger, .ps-mobile-toggle { display: flex; align-items: center; gap: 8px; border: 1px solid var(--ps-line); background: white; border-radius: 12px; padding: 6px 10px; cursor: pointer; color: var(--ps-ink); }
+.ps-avatar { display: inline-grid; place-items: center; width: 34px; height: 34px; flex-shrink: 0; border-radius: 50%; background: #e7f2eb; color: var(--ps-primary); font-size: 13px; font-weight: 750; }
+.ps-account-name { max-width: 130px; text-overflow: ellipsis; overflow: hidden; white-space: nowrap; font-size: 14px; font-weight: 650; }
+.ps-dropdown { position: absolute; right: 0; top: calc(100% + 10px); width: min(250px, calc(100vw - 32px)); padding: 6px; background: white; border: 1px solid var(--ps-line); border-radius: var(--ps-radius); box-shadow: var(--ps-shadow); }
+.ps-dropdown-info { padding: 10px; border-bottom: 1px solid var(--ps-line); display: grid; gap: 3px; overflow-wrap: anywhere; }
+.ps-dropdown-info span { font-size: 12px; color: var(--ps-muted); }
+.ps-dropdown-info .ps-role-label { color: var(--ps-primary-dark); font-weight: 700; }
+.ps-dropdown a, .ps-dropdown button { display: flex; width: 100%; align-items: center; gap: 10px; text-decoration: none; border: 0; background: transparent; text-align: left; padding: 11px 10px; color: var(--ps-ink); font-size: 14px; cursor: pointer; border-radius: 8px; }
+.ps-dropdown a:hover, .ps-dropdown button:hover { background: var(--ps-surface); }
+.ps-header :is(a, button):focus-visible { outline: 2px solid var(--ps-primary); outline-offset: 3px; }
+.ps-mobile-toggle, .ps-mobile-nav { display: none; }
+.ps-footer { border-top: 1px solid var(--ps-line); background: white; }
+.ps-footer-inner { max-width: 1280px; padding: 22px 24px; margin: 0 auto; display: flex; justify-content: space-between; gap: 12px; align-items: center; }
+.ps-footer-inner span { color: var(--ps-muted); font-size: 13px; }
+.ps-account-page { min-height: 100vh; background: var(--ps-surface); display: flex; flex-direction: column; }
+.ps-account-main { width: min(100% - 40px, 850px); margin: 0 auto; padding: 48px 0; flex: 1; }
+.ps-account-main h1 { font-size: clamp(26px, 5vw, 36px); font-weight: 800; margin: 0 0 22px; letter-spacing: -.8px; }
+.ps-account-card { border: 1px solid var(--ps-line); border-radius: 18px; background: white; padding: clamp(20px, 5vw, 35px); }
+.ps-profile-heading { display: flex; gap: 14px; align-items: center; padding-bottom: 24px; border-bottom: 1px solid var(--ps-line); }
+.ps-avatar-large { width: 64px; height: 64px; }
+.ps-profile-heading h2 { margin: 0; font-size: 23px; font-weight: 750; overflow-wrap: anywhere; }
+.ps-profile-heading p { margin: 3px 0 0; color: var(--ps-muted); font-size: 14px; }
+.ps-detail-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; padding-top: 26px; margin: 0; }
+.ps-detail dt { color: var(--ps-muted); font-size: 13px; margin-bottom: 5px; }
+.ps-detail dd { margin: 0; font-weight: 600; overflow-wrap: anywhere; }
+.ps-profile-loading { padding: 24px; }
+@media (max-width: 900px) {
+  .ps-navbar { padding: 12px 16px; gap: 10px; }
+  .ps-desktop-nav, .ps-desktop-auth { display: none; }
+  .ps-mobile-toggle { display: inline-flex; padding: 9px; }
+  .ps-mobile-nav:not([hidden]) { display: grid; gap: 5px; padding: 8px 16px 16px; border-top: 1px solid var(--ps-line); }
+}
+@media (max-width: 520px) {
+  .ps-account-name { display: none; }
+  .ps-nav-actions { gap: 6px; }
+  .ps-detail-grid { grid-template-columns: 1fr; }
+  .ps-footer-inner { flex-direction: column; align-items: flex-start; padding: 18px 20px; }
+  .ps-account-main { padding: 32px 0; }
+}

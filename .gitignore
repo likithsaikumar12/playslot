@@ -1,0 +1,37 @@
+# Frontend builds and dependencies
+node_modules/
+dist/
+dist-ssr/
+.vite/
+coverage/
+# Backend build artifacts
+target/
+*.class
+# Local credentials and secrets
+.env
+.env.*
+!.env.example
+*.secret
+*.pem
+*.key
+*.jks
+*.p12
+*.pfx
+application-local.properties
+application-local.yml
+application-local.yaml
+# User data, exports, backups
+uploads/
+*.sql
+!backend/src/main/resources/db/migration/*.sql
+*.sql.gz
+*.dump
+*.bak
+*.log
+# Editor / operating system files
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+# Maven wrapper and migration/adoption source files should remain tracked.
